@@ -1,0 +1,170 @@
+:root{
+    --azul:#00e1ff;
+    --azulote:#002fff;
+    --blanco:#ffffff;
+    --negro:#000000;
+    --gris:#929697;
+    --azulito:#92f2ff;
+}
+
+html{font-size:62.5%;
+box-sizing: border-box }
+
+*,*:before, *:after {
+    box-sizing: inherit;
+}
+ 
+body{font-family: google sans;}
+
+.titulo-2 h1,h2{
+    text-align: center;
+    margin-top: 3rem;
+}
+
+h1{
+    font-size:5rem ;
+    color: var(--azulito);
+    padding: 0%;
+    text-align: center;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+
+h2{
+    font-size: 3rem;
+    color: var(--azulote);
+    padding: 0%;
+    font-weight: bold;
+    text-align: center;
+}
+
+.titulo-2{
+    margin-bottom: 3rem;
+}
+
+
+
+.img-contacto{
+    background-image: url(/img/contactanos.jpg);
+    background-size: cover;
+    background-position: center;
+
+    width: 100%;
+    height: 25rem;
+
+    margin-top: 0;
+    margin-bottom: 5rem;
+
+    border-radius: 0 0 2rem 2rem;
+}
+
+
+.contenedor{
+    max-width: 80rem;
+    margin: auto;
+}
+
+.formularios{
+    background: var(--azulito);
+    padding: 1.8rem;
+    border-radius: 1rem;
+}
+
+.formularios fieldset{
+    border: none;
+}
+
+.formularios legend{
+    font-size: 2.3rem;
+    font-weight: bold;
+    text-align: center;
+    color: var(--blanco);
+    margin-bottom: 2rem;
+}
+
+label{
+    font-size: 2rem;
+    color: var(--negro);
+    margin-bottom: 2rem;
+}
+
+.contenedor-campos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+}
+
+.campo{
+    margin-bottom: 2rem;
+}
+
+.i-text{
+    width: 100%;
+    border: none;
+    padding: 1.5rem;
+    border-radius: .5rem;
+}
+
+.boton a{
+    border-radius: 1rem;
+    padding: 1.5rem;
+    width: 10rem;
+}
+
+.filete-2{
+    background-color: var(--azul);
+    width: 100%;
+    height: 20rem;
+}
+
+.logo{
+    
+    width: 175px;
+    height: 120px;
+background-image: url(/img/logo.png);
+   background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    
+
+}
+
+.gracias-1 h1{
+    font-size: 5rem;
+    color: var(--azul);
+    font-weight: bolder;
+    text-align: center;
+    padding: .5rem;
+}
+
+.gracias-2 h2{
+font-size: 5rem;
+    color: var(--azulito);
+    font-weight: bolder;
+    text-align: center;
+    padding: .2rem;
+
+}
+
+.text-one{
+    font-size: 1.9rem;
+    font-weight: bold;
+    color: var(--azulote);
+    text-align: center;
+
+}
+
+.boton-regresar{
+    text-align: center;
+    padding-top: 4rem;
+}
+
+.boton-regresar a{
+    background-color: #27B7F5;
+    color: var(--blanco);
+    padding: 1.5rem 4rem;
+    text-decoration: none;
+    border-radius: 5rem;
+    font-size: 3rem;
+}
